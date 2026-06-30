@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Кампус — КАЗАТУ</title>
+<meta name="description" content="Кампус КАЗАТУ в Астане: научная библиотека, учебные теплицы, опытные поля, зоотехническая ферма и студенческие общежития." />
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">К</div>
+    <div class="nav-logo-text"><strong>КАЗАТУ</strong><span data-i18n="nav.subtitle">Агротехнический университет</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+    <li><a href="about.html" data-i18n="nav.about">О нас</a></li>
+    <li><a href="programs.html" data-i18n="nav.programs">Программы</a></li>
+    <li><a href="admissions.html" data-i18n="nav.admissions">Поступление</a></li>
+    <li><a href="campus.html" class="active" data-i18n="nav.campus">Кампус</a></li>
+    <li><a href="news.html" data-i18n="nav.news">Новости</a></li>
+    <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-btn" data-lang="ru">РУ</button>
+      <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <a href="admissions.html" class="btn-primary" data-i18n="nav.apply">Поступить</a>
+    <button class="hamburger" id="hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" data-i18n="nav.home">Главная</a>
+  <a href="about.html" data-i18n="nav.about">О нас</a>
+  <a href="programs.html" data-i18n="nav.programs">Программы</a>
+  <a href="admissions.html" data-i18n="nav.admissions">Поступление</a>
+  <a href="campus.html" data-i18n="nav.campus">Кампус</a>
+  <a href="news.html" data-i18n="nav.news">Новости</a>
+  <a href="contacts.html" data-i18n="nav.contacts">Контакты</a>
+  <div class="lang-switch">
+    <button class="lang-btn" data-lang="ru">РУ</button>
+    <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-photo" style="background-image:url('assets/img/greenhouse.jpg')"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumbs"><a href="index.html" data-i18n="nav.home">Главная</a><span>/</span><span data-i18n="nav.campus">Кампус</span></div>
+    <div class="section-label" data-i18n="campus.hero.label">Инфраструктура</div>
+    <h1 data-i18n="campus.hero.title">Кампус, где учёба не отделена от поля</h1>
+    <p data-i18n="campus.hero.text">Современная библиотека, промышленные теплицы, опытные поля и зоотехническая ферма — всё в шаговой доступности от аудиторий.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-label fade-up" data-i18n="campus.gallery.label">Галерея</div>
+    <h2 class="section-title fade-up" data-i18n="campus.gallery.title">Объекты университета</h2>
+    <div class="campus-grid">
+      <div class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/hero-astana.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="campus.gallery.c1">Расположение<span data-i18n="campus.gallery.c1sub">В сердце Астаны</span></div>
+      </div>
+      <div class="campus-item fade-up" id="library">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/library-books.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="campus.gallery.c2">Научная библиотека<span data-i18n="campus.gallery.c2sub">Свыше 600 000 изданий</span></div>
+      </div>
+      <div class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/greenhouse.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="campus.gallery.c3">Учебные теплицы<span data-i18n="campus.gallery.c3sub">Промышленные технологии выращивания</span></div>
+      </div>
+      <div class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/tractor-field.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="campus.gallery.c4">Опытные поля<span data-i18n="campus.gallery.c4sub">Полигон для практики студентов</span></div>
+      </div>
+      <div class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/livestock-farm.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="campus.gallery.c5">Зоотехническая ферма<span data-i18n="campus.gallery.c5sub">Практика для будущих ветеринаров</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-label fade-up" data-i18n="campus.stats.label">Цифры</div>
+    <h2 class="section-title fade-up" data-i18n="campus.stats.title">Кампус в цифрах</h2>
+    <div class="facility-grid">
+      <div class="facility-card fade-up"><strong>30+</strong><p data-i18n="campus.stats.s1">Научных лабораторий</p></div>
+      <div class="facility-card fade-up"><strong>600K+</strong><p data-i18n="campus.stats.s2">Изданий в библиотеке</p></div>
+      <div class="facility-card fade-up"><strong>5</strong><p data-i18n="campus.stats.s3">Студенческих общежитий</p></div>
+      <div class="facility-card fade-up"><strong>12</strong><p data-i18n="campus.stats.s4">Спортивных секций</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="dorm">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="section-label fade-up" data-i18n="campus.dorm.label">Проживание</div>
+        <h2 class="section-title fade-up" data-i18n="campus.dorm.title">Общежития для иногородних студентов</h2>
+        <p class="section-sub fade-up" data-i18n="campus.dorm.text1">
+          Университет гарантирует место в общежитии каждому иногороднему студенту.
+          Комнаты на 2–3 человек, стабильный интернет, прачечные и зоны для самостоятельной подготовки.
+        </p>
+        <p class="section-sub fade-up" style="margin-top:16px" data-i18n="campus.dorm.text2">
+          Территория кампуса огорожена и охраняется круглосуточно, рядом — студенческая столовая,
+          спортивные площадки и медпункт.
+        </p>
+      </div>
+      <div class="about-visual fade-up">
+        <div class="about-image-card" style="background-image:url('assets/img/campus-walkway.jpg')"></div>
+        <div class="about-float-badge"><strong>5</strong><span data-i18n="campus.dorm.badge">Общежитий на кампусе</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="admissions">
+  <div class="container" style="text-align:center;">
+    <h2 style="max-width:700px; margin:0 auto 20px" data-i18n="campus.cta.title">Хотите увидеть кампус своими глазами?</h2>
+    <p style="max-width:560px; margin:0 auto 32px" data-i18n="campus.cta.text">Запишитесь на экскурсию по университету или свяжитесь с приёмной комиссией.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="contacts.html" class="btn-hero" data-i18n="campus.cta.b1">Записаться на экскурсию</a>
+      <a href="admissions.html" class="btn-hero-ghost" data-i18n="campus.cta.b2">Условия поступления</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="display:inline-flex; text-decoration:none;">
+        <div class="nav-logo-icon">К</div>
+        <div class="nav-logo-text"><strong>КАЗАТУ</strong><span data-i18n="nav.subtitle">Агротехнический университет</span></div>
+      </div>
+      <p data-i18n="footer.desc">Казахский агротехнический исследовательский университет — ведущий аграрно-технический вуз Казахстана, готовящий специалистов мирового уровня.</p>
+      <div class="social-links">
+        <a class="social-link" href="#">📘</a><a class="social-link" href="#">📸</a><a class="social-link" href="#">📹</a><a class="social-link" href="#">✈️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col1.title">Университет</h4>
+      <ul>
+        <li><a href="about.html" data-i18n="footer.col1.l1">О нас</a></li>
+        <li><a href="about.html#leadership" data-i18n="footer.col1.l2">Руководство</a></li>
+        <li><a href="programs.html" data-i18n="footer.col1.l3">Факультеты</a></li>
+        <li><a href="about.html#accreditation" data-i18n="footer.col1.l4">Аккредитация</a></li>
+        <li><a href="news.html" data-i18n="footer.col1.l5">Наука и новости</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col2.title">Студентам</h4>
+      <ul>
+        <li><a href="campus.html" data-i18n="footer.col2.l1">Кампус</a></li>
+        <li><a href="campus.html#library" data-i18n="footer.col2.l2">Библиотека</a></li>
+        <li><a href="campus.html#dorm" data-i18n="footer.col2.l3">Общежитие</a></li>
+        <li><a href="programs.html" data-i18n="footer.col2.l4">Программы</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col2.l5">Поддержка</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col3.title">Поступление</h4>
+      <ul>
+        <li><a href="admissions.html" data-i18n="footer.col3.l1">Как поступить</a></li>
+        <li><a href="programs.html" data-i18n="footer.col3.l2">Специальности</a></li>
+        <li><a href="admissions.html#grants" data-i18n="footer.col3.l3">Гранты и скидки</a></li>
+        <li><a href="admissions.html#international" data-i18n="footer.col3.l4">Иностранным гражданам</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col3.l5">Приёмная комиссия</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="footer.copy">© 2026 КАЗАТУ. Все права защищены.</span>
+    <span data-i18n="footer.made">Разработано с ❤️ для студентов Казахстана</span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

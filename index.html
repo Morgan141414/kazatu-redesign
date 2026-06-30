@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>КАЗАТУ — Казахский агротехнический исследовательский университет имени С. Сейфуллина</title>
+<meta name="description" content="КАЗАТУ — ведущий аграрно-технический университет Казахстана. 80+ лет опыта, 120+ образовательных программ, международная аккредитация, карьерный центр и сильная научная база." />
+<meta property="og:title" content="КАЗАТУ — Казахский агротехнический университет" />
+<meta property="og:description" content="Знания, которые меняют мир. Поступайте в ведущий аграрно-технический университет Казахстана." />
+<meta property="og:image" content="assets/img/hero-astana.jpg" />
+<meta property="og:type" content="website" />
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">К</div>
+    <div class="nav-logo-text">
+      <strong>КАЗАТУ</strong>
+      <span data-i18n="nav.subtitle">Агротехнический университет</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active" data-i18n="nav.home">Главная</a></li>
+    <li><a href="about.html" data-i18n="nav.about">О нас</a></li>
+    <li><a href="programs.html" data-i18n="nav.programs">Программы</a></li>
+    <li><a href="admissions.html" data-i18n="nav.admissions">Поступление</a></li>
+    <li><a href="campus.html" data-i18n="nav.campus">Кампус</a></li>
+    <li><a href="news.html" data-i18n="nav.news">Новости</a></li>
+    <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-btn" data-lang="ru">РУ</button>
+      <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <a href="admissions.html" class="btn-primary" data-i18n="nav.apply">Поступить</a>
+    <button class="hamburger" id="hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" data-i18n="nav.home">Главная</a>
+  <a href="about.html" data-i18n="nav.about">О нас</a>
+  <a href="programs.html" data-i18n="nav.programs">Программы</a>
+  <a href="admissions.html" data-i18n="nav.admissions">Поступление</a>
+  <a href="campus.html" data-i18n="nav.campus">Кампус</a>
+  <a href="news.html" data-i18n="nav.news">Новости</a>
+  <a href="contacts.html" data-i18n="nav.contacts">Контакты</a>
+  <a href="admissions.html" style="color:var(--green-light); margin-top:16px; font-weight:700" data-i18n="nav.apply_arrow">→ Подать заявку</a>
+  <div class="lang-switch">
+    <button class="lang-btn" data-lang="ru">РУ</button>
+    <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-photo" style="background-image:url('assets/img/hero-astana.jpg')"></div>
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-bg"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge" data-i18n="home.hero.badge">Ведущий аграрный вуз Казахстана</div>
+    <h1>
+      <span data-i18n="home.hero.title1">Знания, которые</span><br/>
+      <span class="highlight" data-i18n="home.hero.title2">меняют мир</span>
+    </h1>
+    <p data-i18n="home.hero.text">
+      Казахский агротехнический исследовательский университет — место, где современная наука
+      встречается с вековыми традициями земли. Готовим специалистов,
+      которые формируют продовольственное будущее Казахстана.
+    </p>
+    <div class="hero-actions">
+      <a href="admissions.html" class="btn-hero">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <span data-i18n="home.hero.cta1">Подать документы</span>
+      </a>
+      <a href="programs.html" class="btn-hero-ghost" data-i18n="home.hero.cta2">Посмотреть программы</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat"><strong data-count="80" data-suffix="+">0</strong><span data-i18n="home.hero.stat1">Лет опыта</span></div>
+    <div class="hero-stat"><strong data-count="15000" data-suffix="+">0</strong><span data-i18n="home.hero.stat2">Студентов</span></div>
+    <div class="hero-stat"><strong data-count="120" data-suffix="+">0</strong><span data-i18n="home.hero.stat3">Специальностей</span></div>
+    <div class="hero-stat"><strong data-count="92" data-suffix="%">0%</strong><span data-i18n="home.hero.stat4">Трудоустройство</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <div class="section-label fade-up" data-i18n="home.about.label">О университете</div>
+        <h2 class="section-title fade-up" data-i18n="home.about.title">Более 80 лет<br/>на пути к знаниям</h2>
+        <p class="section-sub fade-up" data-i18n="home.about.text">
+          КАЗАТУ — один из ведущих аграрно-технических университетов Казахстана,
+          сочетающий фундаментальную науку с практическими навыками.
+          Наши выпускники работают в крупнейших агрохолдингах, министерствах и научных центрах страны и мира.
+        </p>
+        <div class="about-numbers fade-up">
+          <div class="about-number"><strong>80+</strong><p data-i18n="home.about.n1">Лет работы</p></div>
+          <div class="about-number"><strong>15 000+</strong><p data-i18n="home.about.n2">Студентов</p></div>
+          <div class="about-number"><strong>120+</strong><p data-i18n="home.about.n3">Специальностей</p></div>
+          <div class="about-number"><strong>92%</strong><p data-i18n="home.about.n4">Трудоустройство</p></div>
+        </div>
+        <div style="margin-top:32px;">
+          <a href="about.html" class="btn-outline fade-up" data-i18n="home.about.more">Узнать больше об университете →</a>
+        </div>
+      </div>
+      <div class="about-visual fade-up">
+        <div class="about-image-card" style="background-image:url('assets/img/about-wheat.jpg')"></div>
+        <div class="about-float-badge">
+          <strong>#1</strong>
+          <span data-i18n="home.about.badge">Агровуз Казахстана</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="container">
+    <div class="programs-header">
+      <div>
+        <div class="section-label fade-up" data-i18n="home.programs.label">Образование</div>
+        <h2 class="section-title fade-up" data-i18n="home.programs.title">Программы<br/>обучения</h2>
+      </div>
+      <p class="section-sub fade-up" style="margin:0; max-width:340px" data-i18n="home.programs.sub">
+        Выберите из более 120 программ бакалавриата, магистратуры и докторантуры PhD
+      </p>
+    </div>
+    <div class="programs-grid">
+      <a href="programs.html#agro" class="program-card fade-up">
+        <div class="program-icon">🌿</div>
+        <h3 data-i18n="home.programs.p1.title">Агрономия и биотехнология</h3>
+        <p data-i18n="home.programs.p1.text">Современное сельское хозяйство, генетика растений и экологические технологии производства.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.bachelor">Бакалавр</span>
+          <span class="program-tag" data-i18n="common.years4">4 года</span>
+        </div>
+      </a>
+      <a href="programs.html#mech" class="program-card fade-up">
+        <div class="program-icon">⚙️</div>
+        <h3 data-i18n="home.programs.p2.title">Механика и машиностроение</h3>
+        <p data-i18n="home.programs.p2.text">Проектирование агротехники, робототехника и автоматизация сельскохозяйственных процессов.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.bachelor">Бакалавр</span>
+          <span class="program-tag" data-i18n="common.years4">4 года</span>
+        </div>
+      </a>
+      <a href="programs.html#it" class="program-card fade-up">
+        <div class="program-icon">💻</div>
+        <h3 data-i18n="home.programs.p3.title">Информационные технологии</h3>
+        <p data-i18n="home.programs.p3.text">Разработка ПО, анализ данных, AI/ML и цифровые решения для агросектора.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.bachelor">Бакалавр</span>
+          <span class="program-tag" data-i18n="common.years4">4 года</span>
+        </div>
+      </a>
+      <a href="programs.html#vet" class="program-card fade-up">
+        <div class="program-icon">🐄</div>
+        <h3 data-i18n="home.programs.p4.title">Ветеринария и зоотехния</h3>
+        <p data-i18n="home.programs.p4.text">Охрана здоровья животных, племенное дело и современные стандарты животноводства.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.specialist">Специалист</span>
+          <span class="program-tag" data-i18n="common.years5">5 лет</span>
+        </div>
+      </a>
+      <a href="programs.html#econ" class="program-card fade-up">
+        <div class="program-icon">📊</div>
+        <h3 data-i18n="home.programs.p5.title">Экономика и менеджмент</h3>
+        <p data-i18n="home.programs.p5.text">Управление аграрным бизнесом, финансы, маркетинг и международная торговля.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.bachelor">Бакалавр</span>
+          <span class="program-tag" data-i18n="common.years4">4 года</span>
+        </div>
+      </a>
+      <a href="programs.html#magistracy" class="program-card fade-up">
+        <div class="program-icon">🔬</div>
+        <h3 data-i18n="home.programs.p6.title">Магистратура и PhD</h3>
+        <p data-i18n="home.programs.p6.text">Углублённые научные исследования, международные программы двойного диплома.</p>
+        <div class="program-meta">
+          <span class="program-tag" data-i18n="common.master">Магистр</span>
+          <span class="program-tag" data-i18n="common.years2">2 года</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container">
+    <div style="text-align:center; max-width: 600px; margin: 0 auto;">
+      <div class="section-label fade-up" data-i18n="home.why.label">Наши преимущества</div>
+      <h2 class="section-title fade-up" data-i18n="home.why.title">Почему выбирают КАЗАТУ?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <span class="why-icon">🏆</span>
+        <h3 data-i18n="home.why.c1.title">Аккредитация</h3>
+        <p data-i18n="home.why.c1.text">Национальная и международная аккредитация. Дипломы признаются во всём мире.</p>
+      </div>
+      <div class="why-card fade-up">
+        <span class="why-icon">🔭</span>
+        <h3 data-i18n="home.why.c2.title">Наука и исследования</h3>
+        <p data-i18n="home.why.c2.text">Более 30 научных лабораторий, гранты и международные партнёрства.</p>
+      </div>
+      <div class="why-card fade-up">
+        <span class="why-icon">🌍</span>
+        <h3 data-i18n="home.why.c3.title">Международный обмен</h3>
+        <p data-i18n="home.why.c3.text">Программы обмена в 40+ странах, двойные дипломы с европейскими вузами.</p>
+      </div>
+      <div class="why-card fade-up">
+        <span class="why-icon">💼</span>
+        <h3 data-i18n="home.why.c4.title">Карьерный центр</h3>
+        <p data-i18n="home.why.c4.text">Помогаем с трудоустройством с 1-го курса. 92% выпускников работают по специальности.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="container">
+    <div class="programs-header">
+      <div>
+        <div class="section-label fade-up" data-i18n="home.news.label">Новости</div>
+        <h2 class="section-title fade-up" data-i18n="home.news.title">Жизнь университета</h2>
+      </div>
+      <a href="news.html" class="btn-outline fade-up" data-i18n="home.news.all">Все новости →</a>
+    </div>
+    <div class="news-grid">
+      <a href="news.html" class="news-card fade-up">
+        <div class="news-img-wrap"><div class="news-img" style="background-image:url('assets/img/code-screen.jpg')"></div></div>
+        <div class="news-body">
+          <div class="news-category" data-i18n="home.news.n1.cat">Главное событие</div>
+          <h3 data-i18n="home.news.n1.title">КАЗАТУ вошёл в топ-100 лучших университетов СНГ по версии QS Rankings 2025</h3>
+          <div class="news-date" data-i18n="home.news.n1.date">28 июня 2026</div>
+        </div>
+      </a>
+      <a href="news.html" class="news-card fade-up">
+        <div class="news-img-wrap"><div class="news-img" style="background-image:url('assets/img/wheat-closeup.jpg')"></div></div>
+        <div class="news-body">
+          <div class="news-category" data-i18n="home.news.n2.cat">Наука</div>
+          <h3 data-i18n="home.news.n2.title">Учёные университета разработали новый сорт пшеницы, устойчивый к засухе</h3>
+          <div class="news-date" data-i18n="home.news.n2.date">15 июня 2026</div>
+        </div>
+      </a>
+      <a href="news.html" class="news-card fade-up">
+        <div class="news-img-wrap"><div class="news-img" style="background-image:url('assets/img/greenhouse.jpg')"></div></div>
+        <div class="news-body">
+          <div class="news-category" data-i18n="home.news.n3.cat">Партнёрство</div>
+          <h3 data-i18n="home.news.n3.title">Подписано соглашение о сотрудничестве с Wageningen University (Нидерланды)</h3>
+          <div class="news-date" data-i18n="home.news.n3.date">5 июня 2026</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSIONS CTA -->
+<section class="admissions" id="admissions">
+  <div class="container">
+    <div class="admissions-grid">
+      <div>
+        <div class="section-label" style="color: rgba(255,255,255,0.5)" data-i18n="home.adm.label">Поступление 2026</div>
+        <h2 data-i18n="home.adm.title">Начни своё<br/>будущее сегодня</h2>
+        <p data-i18n="home.adm.text">Приём документов открыт. Подай заявку онлайн за 10 минут и получи ответ в течение 3 рабочих дней.</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="admissions.html" class="btn-hero" data-i18n="home.adm.cta1">Подать заявку</a>
+          <a href="admissions.html" class="btn-hero-ghost" data-i18n="home.adm.cta2">Узнать больше</a>
+        </div>
+      </div>
+      <div class="admissions-steps">
+        <div class="admissions-step">
+          <div class="step-num">1</div>
+          <div><h4 data-i18n="home.adm.s1.title">Заполните анкету</h4><p data-i18n="home.adm.s1.text">Базовые данные и выбор специальности</p></div>
+        </div>
+        <div class="admissions-step">
+          <div class="step-num">2</div>
+          <div><h4 data-i18n="home.adm.s2.title">Загрузите документы</h4><p data-i18n="home.adm.s2.text">Аттестат, ЕНТ, удостоверение личности</p></div>
+        </div>
+        <div class="admissions-step">
+          <div class="step-num">3</div>
+          <div><h4 data-i18n="home.adm.s3.title">Ожидайте решения</h4><p data-i18n="home.adm.s3.text">Результат — в течение 3 рабочих дней</p></div>
+        </div>
+        <div class="admissions-step">
+          <div class="step-num">4</div>
+          <div><h4 data-i18n="home.adm.s4.title">Подпишите договор</h4><p data-i18n="home.adm.s4.text">Онлайн или в приёмной комиссии</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS TEASER -->
+<section id="campus">
+  <div class="container">
+    <div class="programs-header">
+      <div>
+        <div class="section-label fade-up" data-i18n="home.campus.label">Инфраструктура</div>
+        <h2 class="section-title fade-up" data-i18n="home.campus.title">Наш кампус</h2>
+      </div>
+      <a href="campus.html" class="btn-outline fade-up" data-i18n="home.campus.all">Весь кампус →</a>
+    </div>
+    <div class="campus-grid">
+      <a href="campus.html" class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/hero-astana.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="home.campus.c1">В сердце Астаны</div>
+      </a>
+      <a href="campus.html" class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/library-books.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="home.campus.c2">Научная библиотека</div>
+      </a>
+      <a href="campus.html" class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/greenhouse.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="home.campus.c3">Учебные теплицы</div>
+      </a>
+      <a href="campus.html" class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/tractor-field.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="home.campus.c4">Опытные поля</div>
+      </a>
+      <a href="campus.html" class="campus-item fade-up">
+        <div class="campus-img"><div class="campus-img-inner" style="background-image:url('assets/img/livestock-farm.jpg')"></div></div>
+        <div class="campus-caption" data-i18n="home.campus.c5">Зоотехническая ферма</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div style="text-align:center; max-width:600px; margin:0 auto;">
+      <div class="section-label fade-up" data-i18n="home.test.label">Отзывы</div>
+      <h2 class="section-title fade-up" data-i18n="home.test.title">Что говорят наши студенты</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <blockquote data-i18n="home.test.t1.text">«КАЗАТУ дал мне не просто диплом — я получил настоящее понимание профессии. Преподаватели всегда доступны, материально-техническая база на высоте.»</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">АС</div>
+          <div><div class="author-name" data-i18n="home.test.t1.name">Айдар Сейткали</div><div class="author-role" data-i18n="home.test.t1.role">Выпускник, специальность «ИТ», 2024</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <blockquote data-i18n="home.test.t2.text">«Благодаря программе международного обмена я провела семестр в Германии. КАЗАТУ открывает двери, о которых не мечтала.»</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">МН</div>
+          <div><div class="author-name" data-i18n="home.test.t2.name">Мадина Нурланова</div><div class="author-role" data-i18n="home.test.t2.role">Студентка 3 курса, агрономия</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="stars">★★★★★</div>
+        <blockquote data-i18n="home.test.t3.text">«Научная лаборатория университета позволила мне опубликовать 2 статьи ещё на 2 курсе. Здесь реально поддерживают молодых учёных.»</blockquote>
+        <div class="testimonial-author">
+          <div class="author-avatar">ТД</div>
+          <div><div class="author-name" data-i18n="home.test.t3.name">Темирлан Джаксыбеков</div><div class="author-role" data-i18n="home.test.t3.role">Аспирант, кафедра биотехнологий</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="display:inline-flex; text-decoration:none;">
+        <div class="nav-logo-icon">К</div>
+        <div class="nav-logo-text"><strong>КАЗАТУ</strong><span data-i18n="nav.subtitle">Агротехнический университет</span></div>
+      </div>
+      <p data-i18n="footer.desc">Казахский агротехнический исследовательский университет — ведущий аграрно-технический вуз Казахстана, готовящий специалистов мирового уровня.</p>
+      <div class="social-links">
+        <a class="social-link" href="#" aria-label="Facebook">📘</a>
+        <a class="social-link" href="#" aria-label="Instagram">📸</a>
+        <a class="social-link" href="#" aria-label="YouTube">📹</a>
+        <a class="social-link" href="#" aria-label="Telegram">✈️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col1.title">Университет</h4>
+      <ul>
+        <li><a href="about.html" data-i18n="footer.col1.l1">О нас</a></li>
+        <li><a href="about.html#leadership" data-i18n="footer.col1.l2">Руководство</a></li>
+        <li><a href="programs.html" data-i18n="footer.col1.l3">Факультеты</a></li>
+        <li><a href="about.html#accreditation" data-i18n="footer.col1.l4">Аккредитация</a></li>
+        <li><a href="news.html" data-i18n="footer.col1.l5">Наука и новости</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col2.title">Студентам</h4>
+      <ul>
+        <li><a href="campus.html" data-i18n="footer.col2.l1">Кампус</a></li>
+        <li><a href="campus.html#library" data-i18n="footer.col2.l2">Библиотека</a></li>
+        <li><a href="campus.html#dorm" data-i18n="footer.col2.l3">Общежитие</a></li>
+        <li><a href="programs.html" data-i18n="footer.col2.l4">Программы</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col2.l5">Поддержка</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col3.title">Поступление</h4>
+      <ul>
+        <li><a href="admissions.html" data-i18n="footer.col3.l1">Как поступить</a></li>
+        <li><a href="programs.html" data-i18n="footer.col3.l2">Специальности</a></li>
+        <li><a href="admissions.html#grants" data-i18n="footer.col3.l3">Гранты и скидки</a></li>
+        <li><a href="admissions.html#international" data-i18n="footer.col3.l4">Иностранным гражданам</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col3.l5">Приёмная комиссия</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="footer.copy">© 2026 КАЗАТУ. Все права защищены.</span>
+    <span data-i18n="footer.made">Разработано с ❤️ для студентов Казахстана</span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

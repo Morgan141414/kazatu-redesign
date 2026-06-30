@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Контакты — КАЗАТУ</title>
+<meta name="description" content="Свяжитесь с приёмной комиссией КАЗАТУ: адрес, телефон, email и онлайн-форма обратной связи." />
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">К</div>
+    <div class="nav-logo-text"><strong>КАЗАТУ</strong><span data-i18n="nav.subtitle">Агротехнический университет</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+    <li><a href="about.html" data-i18n="nav.about">О нас</a></li>
+    <li><a href="programs.html" data-i18n="nav.programs">Программы</a></li>
+    <li><a href="admissions.html" data-i18n="nav.admissions">Поступление</a></li>
+    <li><a href="campus.html" data-i18n="nav.campus">Кампус</a></li>
+    <li><a href="news.html" data-i18n="nav.news">Новости</a></li>
+    <li><a href="contacts.html" class="active" data-i18n="nav.contacts">Контакты</a></li>
+  </ul>
+  <div class="nav-actions">
+    <div class="lang-switch" id="langSwitch">
+      <button class="lang-btn" data-lang="ru">РУ</button>
+      <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <a href="admissions.html" class="btn-primary" data-i18n="nav.apply">Поступить</a>
+    <button class="hamburger" id="hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" data-i18n="nav.home">Главная</a>
+  <a href="about.html" data-i18n="nav.about">О нас</a>
+  <a href="programs.html" data-i18n="nav.programs">Программы</a>
+  <a href="admissions.html" data-i18n="nav.admissions">Поступление</a>
+  <a href="campus.html" data-i18n="nav.campus">Кампус</a>
+  <a href="news.html" data-i18n="nav.news">Новости</a>
+  <a href="contacts.html" data-i18n="nav.contacts">Контакты</a>
+  <div class="lang-switch">
+    <button class="lang-btn" data-lang="ru">РУ</button>
+    <button class="lang-btn" data-lang="kz">ҚАЗ</button>
+    <button class="lang-btn" data-lang="en">EN</button>
+  </div>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-photo" style="background-image:url('assets/img/hero-astana.jpg')"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumbs"><a href="index.html" data-i18n="nav.home">Главная</a><span>/</span><span data-i18n="nav.contacts">Контакты</span></div>
+    <div class="section-label" data-i18n="contacts.hero.label">Контакты</div>
+    <h1 data-i18n="contacts.hero.title">Свяжитесь с нами</h1>
+    <p data-i18n="contacts.hero.text">Задайте вопрос приёмной комиссии или оставьте заявку — ответим в течение 24 часов.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="contacts-grid">
+      <div class="contact-info fade-up">
+        <h3 style="font-size:20px; font-weight:700; margin-bottom:24px;" data-i18n="contacts.info.title">Реквизиты</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div><h4 data-i18n="contacts.info.address.label">Адрес</h4><p data-i18n="contacts.info.address.value">г. Астана, пр. Победы 62</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div><h4 data-i18n="contacts.info.phone.label">Телефон приёмной комиссии</h4><p>+7 (7172) 31-59-02</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div><h4 data-i18n="contacts.info.email.label">Email</h4><p>admission@kazatu.edu.kz</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div><h4 data-i18n="contacts.info.hours.label">Режим работы</h4><p data-i18n="contacts.info.hours.value">Пн–Пт: 9:00 — 18:00</p></div>
+        </div>
+        <div style="margin-top:24px;">
+          <h4 style="font-size:13px; color:var(--text-muted); margin-bottom:12px;" data-i18n="contacts.info.social">Мы в социальных сетях</h4>
+          <div class="social-links">
+            <a class="social-link" href="#">📘</a><a class="social-link" href="#">📸</a><a class="social-link" href="#">📹</a><a class="social-link" href="#">✈️</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form fade-up">
+        <h3 style="font-size:20px; font-weight:700; margin-bottom:24px;" data-i18n="contacts.form.title">Написать нам</h3>
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="contacts.form.name">Имя</label>
+              <input type="text" name="name" placeholder="Ваше имя" required />
+              <div class="form-error" data-i18n="contacts.form.err_name">Пожалуйста, укажите имя</div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="contacts.form.phone">Телефон</label>
+              <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+              <div class="form-error" data-i18n="contacts.form.err_phone">Пожалуйста, укажите телефон</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="contacts.form.email">Email</label>
+            <input type="email" name="email" placeholder="example@mail.com" required />
+            <div class="form-error" data-i18n="contacts.form.err_email">Пожалуйста, укажите email</div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="contacts.form.topic">Тема обращения</label>
+            <select name="topic">
+              <option data-i18n="contacts.form.t1">Поступление</option>
+              <option data-i18n="contacts.form.t2">Программы обучения</option>
+              <option data-i18n="contacts.form.t3">Общежитие</option>
+              <option data-i18n="contacts.form.t4">Международное сотрудничество</option>
+              <option data-i18n="contacts.form.t5">Другое</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="contacts.form.message">Сообщение</label>
+            <textarea name="message" placeholder="Ваш вопрос..." required></textarea>
+            <div class="form-error" data-i18n="contacts.form.err_message">Пожалуйста, опишите ваш вопрос</div>
+          </div>
+          <button class="btn-hero" type="submit" style="width:100%; justify-content:center;" data-i18n="contacts.form.submit">
+            Отправить сообщение
+          </button>
+          <p class="form-note" data-i18n="contacts.form.note">Нажимая «Отправить», вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-embed fade-up">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=71.40%2C51.12%2C71.50%2C51.18&layer=mapnik" loading="lazy" title="Карта — Астана"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo" style="display:inline-flex; text-decoration:none;">
+        <div class="nav-logo-icon">К</div>
+        <div class="nav-logo-text"><strong>КАЗАТУ</strong><span data-i18n="nav.subtitle">Агротехнический университет</span></div>
+      </div>
+      <p data-i18n="footer.desc">Казахский агротехнический исследовательский университет — ведущий аграрно-технический вуз Казахстана, готовящий специалистов мирового уровня.</p>
+      <div class="social-links">
+        <a class="social-link" href="#">📘</a><a class="social-link" href="#">📸</a><a class="social-link" href="#">📹</a><a class="social-link" href="#">✈️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col1.title">Университет</h4>
+      <ul>
+        <li><a href="about.html" data-i18n="footer.col1.l1">О нас</a></li>
+        <li><a href="about.html#leadership" data-i18n="footer.col1.l2">Руководство</a></li>
+        <li><a href="programs.html" data-i18n="footer.col1.l3">Факультеты</a></li>
+        <li><a href="about.html#accreditation" data-i18n="footer.col1.l4">Аккредитация</a></li>
+        <li><a href="news.html" data-i18n="footer.col1.l5">Наука и новости</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col2.title">Студентам</h4>
+      <ul>
+        <li><a href="campus.html" data-i18n="footer.col2.l1">Кампус</a></li>
+        <li><a href="campus.html#library" data-i18n="footer.col2.l2">Библиотека</a></li>
+        <li><a href="campus.html#dorm" data-i18n="footer.col2.l3">Общежитие</a></li>
+        <li><a href="programs.html" data-i18n="footer.col2.l4">Программы</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col2.l5">Поддержка</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer.col3.title">Поступление</h4>
+      <ul>
+        <li><a href="admissions.html" data-i18n="footer.col3.l1">Как поступить</a></li>
+        <li><a href="programs.html" data-i18n="footer.col3.l2">Специальности</a></li>
+        <li><a href="admissions.html#grants" data-i18n="footer.col3.l3">Гранты и скидки</a></li>
+        <li><a href="admissions.html#international" data-i18n="footer.col3.l4">Иностранным гражданам</a></li>
+        <li><a href="contacts.html" data-i18n="footer.col3.l5">Приёмная комиссия</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-i18n="footer.copy">© 2026 КАЗАТУ. Все права защищены.</span>
+    <span data-i18n="footer.made">Разработано с ❤️ для студентов Казахстана</span>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
